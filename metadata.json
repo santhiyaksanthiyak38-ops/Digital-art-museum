@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Digital Art Museum",
+  "description": "Smart Digital Artwork Repository and Interactive Virtual Display Portal featuring virtual exhibition galleries, authenticity certificates, QR verification, live auctions, collaborative studio, AR preview, and AI artwork recognition.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
